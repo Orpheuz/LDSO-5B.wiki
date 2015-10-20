@@ -1,0 +1,1 @@
+Instachef is a project with the main goal of letting people share their recipes within the social network of our app, providing a sleek interactive interface, with the possibility of looking for healthy recipes and, optionally, basic meal plans based on information about the user, explaining some nutritional facts useful for the user.
