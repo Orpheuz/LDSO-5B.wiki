@@ -7,4 +7,4 @@ To manage the view, we will use **Angular.js**, manipulating and binding the dat
 
 We chose to use both of these technologies together because **Angular on Rails** is a well-know implementation design that facilitates the use of templates and gems to make our product richer.
 
-**Bootstrap** will be used to build a responsive interface via high-quality **HTML** , **CSS ** and **JavaScript** . 
+**Bootstrap** will be used to build a responsive interface via high-quality **HTML** , **CSS** and **JavaScript** . 
