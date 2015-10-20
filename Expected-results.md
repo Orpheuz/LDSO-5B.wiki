@@ -1,0 +1,1 @@
+We expect this app to cativate people to easily find recipes adequate for their lifestyle and needs, and allow them to share their results not only on the site but also on other social networks.
