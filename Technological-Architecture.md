@@ -8,3 +8,22 @@ To manage the view, we will use **Angular.js**, manipulating and binding the dat
 We chose to use both of these technologies together because **Angular on Rails** is a well-know implementation design that facilitates the use of templates and gems to make our product richer.
 
 **Bootstrap** will be used to build a responsive interface via high-quality **HTML** , **CSS** and **JavaScript** . 
+
+# Physical Architecture
+
+| File/folder            	| Purpose                                                                                                                                        	|
+|------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------	|
+| app/                   	| Contains the controllers, models, views, helpers, mailers and assets for the application.                                                      	|
+| app/assets/javascripts 	|                                                                                                                                                	|
+| bin/                   	| Contains the rails script that starts the app and can contain other scripts used to setup, deploy or run your application.                     	|
+| config/                	| Configuration of the application's routes, database, and more. This is covered in more detail in Configuring Rails Applications.               	|
+| config.ru              	| Rack configuration for Rack based servers used to start the application.                                                                       	|
+| db/                    	| Contains the current database schema, as well as the database migrations.                                                                      	|
+| Gemfile Gemfile.lock   	| These files allow us to specify what gem dependencies are needed for the Rails application. These files are used by the Bundler gem.           	|
+| lib/                   	| Extended modules for the application.                                                                                                          	|
+| log/                   	| Application log files.                                                                                                                         	|
+| public/                	| The only folder seen by the world as-is. Contains static files and compiled assets.                                                            	|
+| Rakefile               	| This file locates and loads tasks that can be run from the command line. The task definitions are defined throughout the components of Rails.  	|
+| test/                  	| Unit tests, fixtures, and other test apparatus.                                                                                                	|
+| tmp/                   	| Temporary files (like cache, pid, and session files).                                                                                          	|
+| vendor/                	| A place for all third-party code. this includes vendored gems.                                                                                 	|
