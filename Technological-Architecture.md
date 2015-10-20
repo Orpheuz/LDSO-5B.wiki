@@ -10,10 +10,11 @@ We chose to use both of these technologies together because **Angular on Rails**
 **Bootstrap** will be used to build a responsive interface via high-quality **HTML** , **CSS** and **JavaScript** . 
 
 # Physical Architecture
+
 | File/folder            | Purpose                                                                                                                                        |
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | app/                   | Contains the controllers, models, views, helpers, mailers and assets for the application.                                                      |
-| app/assets/javascripts |                                                                                                                                                |
+| app/assets/javascripts | Contains not only the js files normally used but also the templates used by angularjs and angular-templates gem                                |
 | bin/                   | Contains the rails script that starts the app and can contain other scripts used to setup, deploy or run your application.                     |
 | config/                | Configuration of the application's routes, database, and more. This is covered in more detail in Configuring Rails Applications.               |
 | config.ru              | Rack configuration for Rack based servers used to start the application.                                                                       |
