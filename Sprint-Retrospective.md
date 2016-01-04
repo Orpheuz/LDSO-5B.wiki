@@ -31,3 +31,34 @@
 
 # O que não estamos a fazer
 * Não temos testes unitários devido a ser difícil cria-los tão tarde após o desenvolvimento das features, o que implica uma pausa para fazer o que devia ter sido feito antes
+
+
+# Sprint 4
+
+# Aspetos positivos
+
+* É mais facil arranjar partes do trabalho e problemas que ficaram para tras quando ainda passou pouco tempo desdo do sprint de onde eles surgiram
+* Melhor organização de produto final e em desenvolvimento assim como deploy em servidor externo
+
+# Aspetos negativos
+* Uma falta de disponibilidade para trabalhar levou a uma desorganização maior que levou a um atraso no desenvolvimento da sprint
+
+
+# O que não estamos a fazer
+* Testes unitarios para cobrirem as funcionalidades da aplicação
+
+
+# Final
+
+# Aspetos positivos
+
+* Tamanho das sprints
+
+
+# Aspetos negativos
+* 
+
+
+# O que não estamos a fazer
+* Boa definição de tempo de trabalho por semana
+* Organização das ferramentas numa fase inicial mais em detalhe
